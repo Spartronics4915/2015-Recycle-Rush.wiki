@@ -19,7 +19,7 @@
 4. Edit the code \o/
 5. Commit the code by running `git add && git commit -m "commit message goes here"` in the git client.
 6. Push your commit to your forked repository by running `git push`
-7. Visit your repository on GitHub's website, and click the green "Create Pull Request" button to submit a pull request to the main Spartronics repository.
+7. Visit your repository on GitHub's website, and click the "Pull Request" button on the right (![](http://i.imgur.com/ky28mHH.png)) to submit a pull request to the main Spartronics repository.
 8. You might be done.
 
 [Java Development Kit]: http://www.oracle.com/technetwork/java/javase/downloads/index.html
