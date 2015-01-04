@@ -1,3 +1,6 @@
+<!-- put an X inside the "checkboxes" to check them
+- [X] checked item
+ -->
 - [ ] [2015 FRC Control System Hardware Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144968-2015-frc-control-system-hardware-overview)
 - [ ] [Wiring the 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144971-wiring-the-2015-frc-control-system)
 - [ ] [2015 FRC Software Component Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144981-2015-frc-software-component-overview)
