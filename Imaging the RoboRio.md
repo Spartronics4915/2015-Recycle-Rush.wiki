@@ -11,6 +11,6 @@ We used the WPI website to find a [tutorial](https://wpilib.screenstepslive.com/
 3. After download is complete, internet access is needed to complete installation
    School Wifi has yet to work on Classmate, Mr. Chee will fix.
 4. Installation is another 10-15  min process.
-5. Finished updating RoboRio Firmware.
+5. 
 
 to be continued...
