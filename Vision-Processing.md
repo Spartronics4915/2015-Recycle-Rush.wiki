@@ -52,3 +52,11 @@ We need to choose image processing software in order to assist drivers or automa
     1. What field components or other resources do we need for simulation validation? ie. do we need some of the red and blue carpet to evaluate contrast?  
     1. Do we need a curtain of some sort to obstruct the driver's view?
 
+## Comparison of Cameras
+
+We need a basic understanding of the benefits and strengths of each camera in order to determine which tasks are best suited to each.  It may also be valuable to capture notes on the preferred configurations in order to achieve certain types of tasks.
+
+### Axis M1013 Camera
+
+### Microsoft Lifecam HD-3000
+
