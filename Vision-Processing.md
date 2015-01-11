@@ -50,5 +50,6 @@ We need to choose image processing software in order to assist drivers or automa
 * Test strategy
 ** What do we need to test?
 ** What field components or other resources do we need for simulation validation?
-*** ie. do we need some of the red and blue carpet to evaluate contrast?  Do we need a curtain of some sort to obstruct the driver's view?
+*** ie. do we need some of the red and blue carpet to evaluate contrast?  
+*** Do we need a curtain of some sort to obstruct the driver's view?
 
