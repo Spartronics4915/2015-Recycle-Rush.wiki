@@ -32,12 +32,12 @@ We need to choose image processing software in order to assist drivers or automa
 ### Roborealm - www.roborealm.com/
 * (we have 5 free licenses if we want to use it)
 
-### OpenCV - opencv.org/
+### OpenCV - www.opencv.org/
 * see links above from team 2168
 
-### Matlab's Image Processing Toolbox
+### Matlab's Image Processing Toolbox - www.mathworks.com/products/image/
 
-### NI Vision
+### NI Vision - www.ni.com/vision/
 
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
 ### Task Example
