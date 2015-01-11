@@ -21,6 +21,14 @@ Here is a picture and description of the configuration we are trying to achieve:
 
 ## Software possibilities for Vision Targets
 
+We need to choose image processing software in order to assist drivers or automate actions taken based on the data we gain from the cameras.  Since this is a critically important (we identified it as #1) priority for our team strategy and a new learning area for software developers and other team members, here is a proposed set of criteria to use for choosing a system:
+
+* Prefer one solution that can be used for both cameras
+* Prefer solutions that are widely used and well documented within the FRC and RoboRIO tool chain
+* Prefer to reuse existing tested solutions where possible.  Invest our time in general learning and the unique needs of our robot.
+* Prefer ease of achieving highest priority vision goals over flexibility (if it brings complexity) of reaching edge cases or capabilities thought to be needed in the future.
+* Be cost conscious, but not necessarily tied to lowest cost.  We are budgeting a maximum of $xxx for this
+
 ### Roborealm - www.roborealm.com/
 * (we have 5 free licenses if we want to use it)
 
@@ -32,10 +40,15 @@ Here is a picture and description of the configuration we are trying to achieve:
 ### NI Vision
 
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
-### Task
+### Task Example
 * Description
+* References to known approaches
 * Preferred camera location
 * Preferred camera
 * How would the driver control or activate it?
 * What image processing algorithms would we need to use or write?
+* Test strategy
+** What do we need to test?
+** What field components or other resources do we need for simulation validation?
+*** ie. do we need some of the red and blue carpet to evaluate contrast?  Do we need a curtain of some sort to obstruct the driver's view?
 
