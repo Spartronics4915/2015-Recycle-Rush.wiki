@@ -6,7 +6,7 @@
 - [ ] [2015 FRC Software Component Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144981-2015-frc-software-component-overview)
 - [ ] [Imaging your Classmate (Rookie USB stick)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144973-imaging-your-classmate-rookie-usb-stick)
 - [ ] [Imaging your Classmate (Veteran/Rookie Image Download)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144974-imaging-your-classmate-veteran-rookie-image-download)
-- [ ] [Installing LabVIEW for FRC 2015 (LabVIEW only)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145005-installing-labview-for-frc-2015-labview-only)
+- [ ] ~~[Installing LabVIEW for FRC 2015 (LabVIEW only)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145005-installing-labview-for-frc-2015-labview-only)~~
 - [ ] [Installing Eclipse (C++/Java)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java)
 - [ ] [Installing the FRC 2015 Update Suite (All Languages)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2015-update-suite-all-languages)
 - [ ] [Updating your roboRIO firmware](http://wpilib.screenstepslive.com/s/4485/m/13503/l/273817-updating-your-roborio-firmware)
