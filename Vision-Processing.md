@@ -23,9 +23,12 @@ Here is a picture and description of the configuration we are trying to achieve:
 
 ### Roborealm - www.roborealm.com/
 * (we have 5 free licenses if we want to use it)
+
 ### OpenCV - opencv.org/
 * see links above from team 2168
+
 ### Matlab's Image Processing Toolbox
+
 ### NI Vision
 
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
