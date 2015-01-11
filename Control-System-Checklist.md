@@ -1,19 +1,19 @@
 <!-- put an X inside the "checkboxes" to check them
 - [X] checked item
  -->
-- [ ] [2015 FRC Control System Hardware Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144968-2015-frc-control-system-hardware-overview)
-- [ ] [Wiring the 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144971-wiring-the-2015-frc-control-system)
-- [ ] [2015 FRC Software Component Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144981-2015-frc-software-component-overview)
-- [ ] [Imaging your Classmate (Rookie USB stick)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144973-imaging-your-classmate-rookie-usb-stick)
-- [ ] [Imaging your Classmate (Veteran/Rookie Image Download)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144974-imaging-your-classmate-veteran-rookie-image-download)
+- [X] [2015 FRC Control System Hardware Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144968-2015-frc-control-system-hardware-overview)
+- [X] [Wiring the 2015 FRC Control System](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144971-wiring-the-2015-frc-control-system)
+- [X] [2015 FRC Software Component Overview](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144981-2015-frc-software-component-overview)
+- [ ] ~~[Imaging your Classmate (Rookie USB stick)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144973-imaging-your-classmate-rookie-usb-stick)~~
+- [X] [Imaging your Classmate (Veteran/Rookie Image Download)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144974-imaging-your-classmate-veteran-rookie-image-download)
 - [ ] ~~[Installing LabVIEW for FRC 2015 (LabVIEW only)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145005-installing-labview-for-frc-2015-labview-only)~~
-- [ ] [Installing Eclipse (C++/Java)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java)
-- [ ] [Installing the FRC 2015 Update Suite (All Languages)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2015-update-suite-all-languages)
-- [ ] [Updating your roboRIO firmware](http://wpilib.screenstepslive.com/s/4485/m/13503/l/273817-updating-your-roborio-firmware)
-- [ ] [Imaging your roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
-- [ ] [Installing Java 8 on the roboRIO using the FRC roboRIO Java Installer (Java only)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only)
+- [X] [Installing Eclipse (C++/Java)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/145002-installing-eclipse-c-java)
+- [X] [Installing the FRC 2015 Update Suite (All Languages)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-2015-update-suite-all-languages)
+- [X] [Updating your roboRIO firmware](http://wpilib.screenstepslive.com/s/4485/m/13503/l/273817-updating-your-roborio-firmware)
+- [X] [Imaging your roboRIO](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio)
+- [X] [Installing Java 8 on the roboRIO using the FRC roboRIO Java Installer (Java only)](http://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-the-roborio-using-the-frc-roborio-java-installer-java-only)
 - [ ] [RoboRIO Networking](http://wpilib.screenstepslive.com/s/4485/m/13503/l/242608-roborio-networking)
-- [ ] [FRC Driver Station Software](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144976-frc-driver-station-software)
+- [X] [FRC Driver Station Software](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144976-frc-driver-station-software)
 - [ ] [Running your Benchtop Test Program - Tethered](http://wpilib.screenstepslive.com/s/4485/m/13503/l/146462-running-your-benchtop-test-program-tethered)
 - [ ] [Programming your radio for home use](http://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radio-for-home-use)
 - [ ] [Running your Benchtop Test Program - Wireless](http://wpilib.screenstepslive.com/s/4485/m/13503/l/146463-running-your-benchtop-test-program-wireless)
