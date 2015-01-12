@@ -16,20 +16,31 @@ The Microsoft camera is cheap (30.00) and is HD, giving us a higher quality visi
 
 ### Birds-eye view cameras
 
+### Other camera mentions
+
+http://www.chiefdelphi.com/forums/showthread.php?p=1405211 - PS3 eye mentioned here
+
 We need to determine our needs and select a birds-eye camera if our priorities demand it.
 
 ## Basic Vision System setup
 Our near term goal is to a fundamental vision system in place for both cameras so that we are prepared to learn about usage of the vision system in the context of Recycle Rush.  We will have succeeded when drivers can see the input from one camera or the other and use that input to manual operate the prototype robot.
 
+Useful links:
+
+http://team358.org/files/programming/ControlSystem2015-2019/#usbcamera
+
+http://www.chiefdelphi.com/forums/showthread.php?p=1407749 - specifically calls out problems and possible rules violations with connecting Axis camera to the 1.5A ports.
+
 ### Common Setup and usage for any camera
 
-1. Use the following instructions to image each RoboRIO: [Imaging the RoboRio](https://github.com/Spartronics4915/2015-Recycle-Rush/wiki/Imaging-the-RoboRio)
-1. Create a "VisionBot" example project within your cloned Recycle Rush Git directory.
-1. Deploy a robot program including camera libraries to the RoboRIO (see camera specific setup below)
-1. View images streamed from the camera in attached driver station using the following instructions:
-1. Incrementally add support for new cameras to the robot program
-1. Push to your Git repository
-1. Send Pull request for inclusion in main repository
+- [] Use the following instructions to image each RoboRIO: [Imaging the RoboRio](https://github.com/Spartronics4915/2015-Recycle-Rush/wiki/Imaging-the-RoboRio)
+- [] Create a "VisionBot" example project within your cloned Recycle Rush Git directory
+- [] Create a sample robot program including the desire camera libraries. 
+- [] Deploy a robot program including camera libraries to the RoboRIO (see camera specific setup below)
+- [] View images streamed from the camera in attached driver station using the following instructions:
+- [] Incrementally add support for new cameras to the robot program
+- [] Push to your Git repository
+- [] Send Pull request for inclusion in main repository
 
 ### Setup checklist for Axis M1013 Camera
 Here is a picture and description of the configuration we are trying to achieve:
@@ -46,8 +57,12 @@ Teams have already used this camera with the new roboRio. Here is [team 2168's c
 Here is a picture and description of the configuration we are trying to achieve:
 <TBD>
 
-1. Task one
-2. Task two
+The following instructions need verification.
+
+- [] Plug the camera into either one of the USB ports on the RoboRIO.  
+- [] Instructions for creating and compiling a sample project with basic image streaming capabilities
+- [] Copy your library to the driver station and continue with deployment instructions above
+- [] Try resetting the RoboRIO if your camera is not recognized.
 
 ## Software possibilities for Vision Targets
 
