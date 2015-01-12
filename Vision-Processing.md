@@ -21,6 +21,16 @@ We need to determine our needs and select a birds-eye camera if our priorities d
 ## Basic Vision System setup
 Our near term goal is to a fundamental vision system in place for both cameras so that we are prepared to learn about usage of the vision system in the context of Recycle Rush.  We will have succeeded when drivers can see the input from one camera or the other and use that input to manual operate the prototype robot.
 
+### Common Setup and usage for any camera
+
+1. Use the following instructions to image each RoboRIO: 
+1. Create a "VisionBot" example project within your cloned Recycle Rush Git directory.
+1. Deploy a robot program including camera libraries to the RoboRIO (see camera specific setup below)
+1. View images streamed from the camera in attached driver station using the following instructions:
+1. Incrementally add support for new cameras to the robot program
+1. Push to your Git repository
+1. Send Pull request for inclusion in main repository
+
 ### Setup checklist for Axis M1013 Camera
 Here is a picture and description of the configuration we are trying to achieve:
 <TBD>
@@ -71,4 +81,3 @@ We need to choose image processing software in order to assist drivers or automa
     1. What do we need to test?
     1. What field components or other resources do we need for simulation validation? ie. do we need some of the red and blue carpet to evaluate contrast?  
     1. Do we need a curtain of some sort to obstruct the driver's view?
-
