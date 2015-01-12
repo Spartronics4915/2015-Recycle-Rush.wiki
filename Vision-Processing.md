@@ -48,14 +48,20 @@ Here is a picture and description of the configuration we are trying to achieve:
 
 Teams have already used this camera with the new roboRio. Here is [team 2168's chiefdelphi post](http://www.chiefdelphi.com/forums/showthread.php?t=131905&highlight=USB+Camera) about it. They have a [well documented github page](https://github.com/Team2168/2168_Vision_Example) too.  
 [Here](https://wpilib.screenstepslive.com/s/4485/m/24194) is 2015's WPI information on vision processing (featuring the Axis camera).  
-[Here](http://wpilib.screenstepslive.com/s/3120/m/8731) is 2014's WPI information on vision processing (also featuring the Axis camera). However, this link has more information into the actual code and processing methods. 
+[Here](http://wpilib.screenstepslive.com/s/3120/m/8731) is 2014's WPI information on vision processing (also featuring the Axis camera). However, this link has more information into the actual code and processing methods.
 
-1. Task one
-2. Task two
+Note: DAP1522 = D-Link router 
+
+- [] Still trying to locate instructions on where this camera should be powered from
+- [] [Configuration of the connected camera](http://wpilib.screenstepslive.com/s/4485/m/24194/l/144985?data-resolve-url=true&data-manual-id=24194)
 
 ### Setup checklist for Microsoft Lifecam HD-3000
 Here is a picture and description of the configuration we are trying to achieve:
 <TBD>
+
+Useful links:
+
+http://www.chiefdelphi.com/forums/showthread.php?t=132509&highlight=lifecam+image+capture - refers to the Eclipse Java WPI simple vision example projects.  _Updates pending to increase frame rate next week_
 
 The following instructions need verification.
 
@@ -76,15 +82,21 @@ We need to choose image processing software in order to assist drivers or automa
 
 ### Roborealm - www.roborealm.com/
 * (we have 5 free licenses if we want to use it)
+* Kawin to investigate and report back on 1/14
 
 ### OpenCV - www.opencv.org/
 * see links above from team 2168
+* Gabe to investigate and report back on 1/14
 
 ### Matlab's Image Processing Toolbox - www.mathworks.com/products/image/
 
 ### NI Vision - www.ni.com/vision/
 
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
+
+Useful links:
+
+[Description of the Field Management System and bandwidth constraints](http://wpilib.screenstepslive.com/s/4485/m/24193/l/291972-fms-whitepaper)
 ### Task Example
 * Description
 * References to known approaches
