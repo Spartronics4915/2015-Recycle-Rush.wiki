@@ -23,7 +23,7 @@ Our near term goal is to a fundamental vision system in place for both cameras s
 
 ### Common Setup and usage for any camera
 
-1. Use the following instructions to image each RoboRIO: 
+1. Use the following instructions to image each RoboRIO: [Imaging the RoboRio](https://github.com/Spartronics4915/2015-Recycle-Rush/wiki/Imaging-the-RoboRio)
 1. Create a "VisionBot" example project within your cloned Recycle Rush Git directory.
 1. Deploy a robot program including camera libraries to the RoboRIO (see camera specific setup below)
 1. View images streamed from the camera in attached driver station using the following instructions:
