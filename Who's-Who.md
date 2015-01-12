@@ -6,4 +6,4 @@ bdv252@gmail.com - Ben DeVries
 cliombatali@gmail.com - Clio Batali
 
 ### Mentors
-mdalton4915@olypm.com (preferred) _or_ mdalton@olypm.com - Michelle Dalton
+mdalton4915@olypm.com (preferred) _or_ mdalton@olypm.com - Michelle Dalton cpsandbox@gmail.com - Clint Pells
