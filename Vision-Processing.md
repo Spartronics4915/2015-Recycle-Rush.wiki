@@ -97,6 +97,10 @@ We need to choose image processing software in order to assist drivers or automa
 Useful links:
 
 [Description of the Field Management System and bandwidth constraints](http://wpilib.screenstepslive.com/s/4485/m/24193/l/291972-fms-whitepaper)
+
+[Interesting video on image processing with NIVision and Axis camera]
+(https://www.youtube.com/watch?v=AkEdmYjPEOU)
+
 ### Task Example
 * Description
 * References to known approaches
