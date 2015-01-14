@@ -105,6 +105,10 @@ Useful links:
 [General image processing guidance from The Saints]
 (https://www.saintsrobotics.com/resources/programming-guide/)
 
+[Brief overview of robot or laptop based image processing] (https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&cad=rja&uact=8&sqi=2&ved=0CFUQFjAH&url=https%3A%2F%2Fcode.google.com%2Fp%2Ffrc2012-team3929%2Fwiki%2FVisionCoding&ei=7BK2VKuUGsr3yQT5poLoCg&usg=AFQjCNEqPAg3-17O7OGZuyGQf2JvwdVx8Q&sig2=oYpR4gAnTBr0E8dwC7I4KA)
+
+[Brief overview of using a separate Raspberry Pi to process images with OpenCV](https://programmaticponderings.wordpress.com/2013/02/09/opencv-and-cvblob-with-raspberry-pi/)
+
 ### Task Example
 * Description
 * References to known approaches
