@@ -83,6 +83,7 @@ We need to choose image processing software in order to assist drivers or automa
 ### Roborealm - www.roborealm.com/
 * (we have 5 free licenses if we want to use it)
 * Kawin to investigate and report back on 1/14
+* [Smart Dashboard installation for use of Roborealm] (http://wpilib.screenstepslive.com/s/4485/m/26401/l/255428-viewing-the-roborealm-output-in-smartdashboard)
 
 ### OpenCV - www.opencv.org/
 * see links above from team 2168
