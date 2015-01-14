@@ -101,6 +101,9 @@ Useful links:
 [Interesting video on image processing with NIVision and Axis camera]
 (https://www.youtube.com/watch?v=AkEdmYjPEOU)
 
+[General image processing guidance from The Saints]
+(https://www.saintsrobotics.com/resources/programming-guide/)
+
 ### Task Example
 * Description
 * References to known approaches
