@@ -3,7 +3,7 @@ Some great resources for its specs/wiring:
 [Technical specs (Vex Robotics)](http://content.vexrobotics.com/vexpro/pdf/Victor-SP-Talon-SRX-Info-Sheet-20140819.pdf)  
 [User's guide (Cross the Road Electronics)] (http://www.crosstheroadelectronics.com/Talon%20SRX%20User's%20Guide.pdf) - pay special attention to this one, particularly section 1.3.3  
   
-This year, our electronics system will be heavily oriented towards PWM connections, rather than CAN. However, this means wiring the Talon SRX a little differently than specified by WPI, as it's mostly set up for CAN wiring. Through the process of wiring, at the point of adding in the motor controllers (in the WPI guide, the Talon SR is used), supplement the listed directions with the following derived from the specs above:  
+This year, our electronics system will be heavily oriented towards PWM connections, rather than CAN. However, this means wiring the Talon SRX a little differently than specified by WPI, as it's mostly set up for CAN wiring. When using the WPI guide, supplement the listed directions (about PWM cables) with the following derived from the specs above:  
        
 * Connect the ground (green) and signal (yellow) PWM wires to the outer edges of a 3-pin PWM plug (this will require either splicing the desired wires onto an existing PWM cable, or assembling PWM casings at the ends of each set of wires)  
 * Note that only two of the four wires will be used - electrically isolate the remaining two to avoid confusion/interference    
