@@ -31,6 +31,8 @@ http://team358.org/files/programming/ControlSystem2015-2019/#usbcamera
 
 https://code.google.com/p/frc2012-team3929/wiki/VisionCoding
 
+http://docs.opencv.org/trunk/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
+
 http://www.chiefdelphi.com/forums/showthread.php?p=1407749 - specifically calls out problems and possible rules violations with connecting Axis camera to the 1.5A ports.
 
 ### Common Setup and usage for any camera
