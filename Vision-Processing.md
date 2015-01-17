@@ -25,9 +25,11 @@ We need to determine our needs and select a birds-eye camera if our priorities d
 ## Basic Vision System setup
 Our near term goal is to a fundamental vision system in place for both cameras so that we are prepared to learn about usage of the vision system in the context of Recycle Rush.  We will have succeeded when drivers can see the input from one camera or the other and use that input to manual operate the prototype robot.
 
-Useful links:
+Useful links:[
 
 http://team358.org/files/programming/ControlSystem2015-2019/#usbcamera
+
+https://code.google.com/p/frc2012-team3929/wiki/VisionCoding
 
 http://www.chiefdelphi.com/forums/showthread.php?p=1407749 - specifically calls out problems and possible rules violations with connecting Axis camera to the 1.5A ports.
 
