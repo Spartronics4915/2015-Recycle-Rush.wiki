@@ -16,6 +16,8 @@ We need a basic understanding of the benefits and strengths of each camera in or
 
 The Microsoft camera is cheap (30.00) and is HD, giving us a higher quality vision.
 
+[Windows camera software](http://www.microsoft.com/hardware/en-us/d/lifecam-hd-3000)
+
 ### Birds-eye view cameras
 
 ### Other camera mentions
