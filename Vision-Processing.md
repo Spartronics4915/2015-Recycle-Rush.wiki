@@ -1,5 +1,7 @@
 This page contains a record of our work plans and progress on implementing a vision system for our Recycle Rush robot.  This is our first year including a vision system so we will be gathering and documenting basic information about the cameras, configuration and software involved in running this sub-system.
 
+[Vision processing whitepaper](http://www.chiefdelphi.com/media/papers/2620)
+
 ## Comparison of Cameras
 
 We need a basic understanding of the benefits and strengths of each camera in order to determine which tasks are best suited to each.  It may also be valuable to capture notes on the preferred configurations in order to achieve certain types of tasks.
