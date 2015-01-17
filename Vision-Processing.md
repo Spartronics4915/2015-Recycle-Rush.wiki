@@ -97,6 +97,8 @@ We need to choose image processing software in order to assist drivers or automa
 ### OpenCV - www.opencv.org/
 * see links above from team 2168
 * Gabe to investigate and report back on 1/14
+* Tutorials:
+[Introductory installation info and samples](http://docs.opencv.org/doc/tutorials/introduction/table_of_content_introduction/table_of_content_introduction.html)
 
 ### Matlab's Image Processing Toolbox - www.mathworks.com/products/image/
 
