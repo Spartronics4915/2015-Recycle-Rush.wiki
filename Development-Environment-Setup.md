@@ -12,7 +12,7 @@
 * Go to File -> New -> Project
 * Expand "WPILib Robot Java Development", choose "Example Robot Java Project"
 * Choose the "Getting Started" project under "Getting Started with Java". Click Finish.
-* Delete the "Getting Started" project (it just helps configure Eclipse correctly): Right-click on "Getting Started" -> "Delete".
+* Delete the "Getting Started" project (it just helps configure Eclipse correctly): Right-click on "Getting Started" -> "Delete" and select "Delete project contents on disk".
 
 ### Import the MecanumDrive Project ###
 * Go to File -> Import
