@@ -89,9 +89,30 @@ We need to choose image processing software in order to assist drivers or automa
 * Be cost conscious, but not necessarily tied to lowest cost.  We are budgeting a maximum of $xxx for this
 
 ### OpenCV - www.opencv.org/
-* see links above from team 2168
-* Gabe to investigate and report back on 1/14
-* Tutorials:
+* Instructions for installing OpenCV for use in a laptop based project:
+
+We think this will be useful for development of image processing algorithms separate from the time when we have access to the robot.  Note: this requires that set the perspective (upper right buttons in Eclipse) to a standard Java project rather than a RobotDev project.
+
+http://docs.opencv.org/trunk/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
+
+Sample projects that can be run this way are located at:
+https://github.com/mdalton-spartronics/Test-OpenCV
+eventually this may move over to the spartronics repository.  Note: the included project links to OpenCV installed exactly as above...I'm not entirely sure if you can just drop that on your system or if you will need to create a duplicate.
+
+* Instructions for installing OpenCV on the Robot so we can run image processing code there:
+
+Note that these instructions and the associated repository contain an OpenCV library configured specifically to run on the Roborio.  We must obtain this library and follow the instructions to place the library and example project on our robot controller.  We are likely to need the webserver address of our Robot which will be: roborio-9999.local or roborio-4915.local depending on which controller we have.
+
+https://github.com/Team2168/2168_Vision_Example
+
+* Use of OpenCV from a Raspberry PI 
+
+Eventually we may find that our Roborio does not have sufficient capabilities to run our image processing.  At that point we may want to consider adding an extra processor to our system.
+
+[Brief overview of using a separate Raspberry Pi to process images with OpenCV](https://programmaticponderings.wordpress.com/2013/02/09/opencv-and-cvblob-with-raspberry-pi/)
+
+
+* General OpenCV Tutorials (many of these use C++):
 [Introductory installation info and samples](http://docs.opencv.org/doc/tutorials/introduction/table_of_content_introduction/table_of_content_introduction.html)
 
 * Useful Links:
@@ -127,7 +148,6 @@ Useful links:
 
 [Brief overview of robot or laptop based image processing] (https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&cad=rja&uact=8&sqi=2&ved=0CFUQFjAH&url=https%3A%2F%2Fcode.google.com%2Fp%2Ffrc2012-team3929%2Fwiki%2FVisionCoding&ei=7BK2VKuUGsr3yQT5poLoCg&usg=AFQjCNEqPAg3-17O7OGZuyGQf2JvwdVx8Q&sig2=oYpR4gAnTBr0E8dwC7I4KA)
 
-[Brief overview of using a separate Raspberry Pi to process images with OpenCV](https://programmaticponderings.wordpress.com/2013/02/09/opencv-and-cvblob-with-raspberry-pi/)
 
 ### Task Example
 * Description
