@@ -3,7 +3,10 @@
  * Command-line client (https://help.github.com/articles/set-up-git/
  * GitHub UI client: https://mac.github.com/ or https://windows.github.com/
 * Fork the 2015-Recycle-Rush repository (in the top-right corner of this page, click Fork)
-* Clone your forked repository somewhere on your computer (and remember where it is!): https://github.com/yourusername/2015-Recycle-Rush
+* Clone your forked repository somewhere on your computer (and remember where it is!)
+ * Command line: git clone https://github.com/yourusername/2015-Recycle-Rush
+* Add the main Spartronics repo as a "remote" to the repository on your computer.
+ * Command line: git remote add spartronics https://github.com/Spartronics4915/2015-Recycle-Rush
 
 ### Setup Eclipse ###
 * Follow the WPILib instructions for Java: https://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java
@@ -26,3 +29,14 @@
 * Click the Run As button at the top of Eclipse (looks like a green Play button).
 * Choose "WPILib Java Deploy" and click OK.
 * In the Console tab at the bottom of Eclipse, the build will fail if you are not connected to the robot wifi.  But above "BUILD FAILED", if you see "Trying Target: roboRIO-4915.local", you have set up your project correctly!
+
+### Get the latest changes into your local repo ###
+To get the latest changes from the main Spartronics repo, pull them into your local repo.
+Command line: git pull spartronics
+
+### Submit changes ###
+To submit changes to the main Spartronics repo:
+* First pull the latest changes from the main Spartronics repo into your local repo (see section above for getting the latest changes).
+* Push your local changes to your forked repo.
+ * Command Line: git push origin
+* Go to your forked repo on the GitHub website. You should see something like "This branch is 1 commit ahead of Spartronics4915:master". Click the "Pull Request" button to start your pull request.
