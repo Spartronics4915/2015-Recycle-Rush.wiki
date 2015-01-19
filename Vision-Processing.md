@@ -6,17 +6,19 @@ This page contains a record of our work plans and progress on implementing a vis
 
 We need a basic understanding of the benefits and strengths of each camera in order to determine which tasks are best suited to each.  It may also be valuable to capture notes on the preferred configurations in order to achieve certain types of tasks.
 
-### Axis M1013 Camera _(1 unused unit currently in our inventory)_
-
-[Axis M1013 Camera](http://www.andymark.com/product-p/am-0667.htm)
-
-### Microsoft Lifecam HD-3000 _(1 unused unity currently in our inventory + one on order)_
+### Microsoft Lifecam HD-3000 _(1 unit currently in our inventory + one on order)_
 
 [Microsoft Lifecam HD-3000 Camera (am-3025)](http://www.andymark.com/product-p/am-3025.htm). 
 
 The Microsoft camera is cheap (30.00) and is HD, giving us a higher quality vision.
 
 [Windows camera software](http://www.microsoft.com/hardware/en-us/d/lifecam-hd-3000)
+
+### Axis M1013 Camera _(1 unused unit currently in our inventory)_
+
+[Axis M1013 Camera](http://www.andymark.com/product-p/am-0667.htm)
+
+http://www.chiefdelphi.com/forums/showthread.php?p=1407749 - specifically calls out problems and possible rules violations with connecting Axis camera to the 1.5A ports.
 
 ### Birds-eye view cameras
 
@@ -29,15 +31,13 @@ We need to determine our needs and select a birds-eye camera if our priorities d
 ## Basic Vision System setup
 Our near term goal is to a fundamental vision system in place for both cameras so that we are prepared to learn about usage of the vision system in the context of Recycle Rush.  We will have succeeded when drivers can see the input from one camera or the other and use that input to manual operate the prototype robot.
 
-Useful links:[
+Useful links:
 
 http://team358.org/files/programming/ControlSystem2015-2019/#usbcamera
 
 https://code.google.com/p/frc2012-team3929/wiki/VisionCoding
 
-http://docs.opencv.org/trunk/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
 
-http://www.chiefdelphi.com/forums/showthread.php?p=1407749 - specifically calls out problems and possible rules violations with connecting Axis camera to the 1.5A ports.
 
 ### Common Setup and usage for any camera
 
@@ -88,21 +88,30 @@ We need to choose image processing software in order to assist drivers or automa
 * Prefer ease of achieving highest priority vision goals over flexibility (if it brings complexity) of reaching edge cases or capabilities thought to be needed in the future.
 * Be cost conscious, but not necessarily tied to lowest cost.  We are budgeting a maximum of $xxx for this
 
-### Roborealm - www.roborealm.com/
-* (we have 5 free licenses if we want to use it)
-* Kawin to investigate and report back on 1/14
-* [Smart Dashboard installation for use of Roborealm] (http://wpilib.screenstepslive.com/s/4485/m/26401/l/255428-viewing-the-roborealm-output-in-smartdashboard)
-* [How to use Roborealm with Axis Camera] (http://forums.usfirst.org/showthread.php?21321-How-to-use-roborealm)
-
 ### OpenCV - www.opencv.org/
 * see links above from team 2168
 * Gabe to investigate and report back on 1/14
 * Tutorials:
 [Introductory installation info and samples](http://docs.opencv.org/doc/tutorials/introduction/table_of_content_introduction/table_of_content_introduction.html)
 
+* Useful Links:
+
+http://docs.opencv.org/trunk/doc/tutorials/introduction/java_eclipse/java_eclipse.html#java-eclipse
+
+
 ### Matlab's Image Processing Toolbox - www.mathworks.com/products/image/
 
-### NI Vision - www.ni.com/vision/
+This package can be used for calculations leading to the generation of instructions for the Robot to take action based on the results of our image processing.
+
+### Roborealm - www.roborealm.com/  (not currently exploring this option)
+* (we have 5 free licenses if we want to use it)
+* Kawin to investigate and report back on 1/14
+* [Smart Dashboard installation for use of Roborealm] (http://wpilib.screenstepslive.com/s/4485/m/26401/l/255428-viewing-the-roborealm-output-in-smartdashboard)
+* [How to use Roborealm with Axis Camera] (http://forums.usfirst.org/showthread.php?21321-How-to-use-roborealm)
+
+### NI Vision - www.ni.com/vision/ (not currently exploring this option)
+
+This system requires the use of LabView software or at least all easily located examples refer to it.  As such we are looking at other options since we don't use LabView.
 
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
 
