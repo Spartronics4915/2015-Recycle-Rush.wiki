@@ -1,6 +1,7 @@
 ### Clone the repository ###
 * Install git: https://help.github.com/articles/set-up-git/
- * Note: You MUST use the command line client.  The GitHub Desktop client does not support multiple remotes, so it will not work with our forking workflow.
+ * You MUST use the command line client.  The GitHub Desktop client does not support multiple remotes, so it will not work with our forking workflow.
+ * You can associate a different text editor with Git, so you don't have to learn VI: https://help.github.com/articles/associating-text-editors-with-git/
 * Fork the 2015-Recycle-Rush repository (in the top-right corner of this page, click Fork)
 * Clone your forked repository somewhere on your computer (and remember where it is!)
  * <code>git clone https://github.com/yourusername/2015-Recycle-Rush</code>
