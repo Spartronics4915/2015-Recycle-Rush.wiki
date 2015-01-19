@@ -3,7 +3,7 @@
  * Command-line client (https://help.github.com/articles/set-up-git/
  * GitHub UI client: https://mac.github.com/ or https://windows.github.com/
 * Fork the 2015-Recycle-Rush repository (in the top-right corner of this page, click Fork)
-* Clone your forked repository somewhere on your computer (and remember where it is!): https://github.com/<yourusername>/2015-Recycle-Rush
+* Clone your forked repository somewhere on your computer (and remember where it is!): https://github.com/yourusername/2015-Recycle-Rush
 
 ### Setup Eclipse ###
 * Follow the WPILib instructions for Java: https://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java
