@@ -2,6 +2,16 @@ This page contains a record of our work plans and progress on implementing a vis
 
 [Vision processing whitepaper](http://www.chiefdelphi.com/media/papers/2620)
 
+## WPI Libraries and information for cameras
+
+[Here](https://wpilib.screenstepslive.com/s/4485/m/24194) is 2015's WPI information on vision processing (featuring the Axis camera).  
+[Here](http://wpilib.screenstepslive.com/s/3120/m/8731) is 2014's WPI information on vision processing (also featuring the Axis camera). However, this link has more information into the actual code and processing methods.
+
+The references above have not yet been updated for 2015 details.  They reference the AXIS camera which we are not currently using.
+
+HOWEVER, there was a general update to the WPI libraries that has bug fixes and imaging improvements.  Please make sure to run updates in your eclipse environment to get the benefits listed at:
+https://wpilib.screenstepslive.com/s/4485/m/13810/l/298314-2015-updates-changelog
+
 ## Comparison of Cameras
 
 We need a basic understanding of the benefits and strengths of each camera in order to determine which tasks are best suited to each.  It may also be valuable to capture notes on the preferred configurations in order to achieve certain types of tasks.
@@ -10,9 +20,10 @@ We need a basic understanding of the benefits and strengths of each camera in or
 
 [Microsoft Lifecam HD-3000 Camera (am-3025)](http://www.andymark.com/product-p/am-3025.htm). 
 
-The Microsoft camera is cheap (30.00) and is HD, giving us a higher quality vision.
+The Microsoft camera is cheap (30.00) and is HD, giving us a higher quality vision.  The camera software allows you to use the camera from the USB port on your laptop.  You can take and view pictures and it stores them in a standard location on your drive.  Since it doesn't seem to provide a way to view pictures from a previous session, you may want to install another image viewer for this purpose.
 
 [Windows camera software](http://www.microsoft.com/hardware/en-us/d/lifecam-hd-3000)
+
 
 ### Axis M1013 Camera _(1 unused unit currently in our inventory)_
 
@@ -55,8 +66,6 @@ Here is a picture and description of the configuration we are trying to achieve:
 <TBD>
 
 Teams have already used this camera with the new roboRio. Here is [team 2168's chiefdelphi post](http://www.chiefdelphi.com/forums/showthread.php?t=131905&highlight=USB+Camera) about it. They have a [well documented github page](https://github.com/Team2168/2168_Vision_Example) too.  
-[Here](https://wpilib.screenstepslive.com/s/4485/m/24194) is 2015's WPI information on vision processing (featuring the Axis camera).  
-[Here](http://wpilib.screenstepslive.com/s/3120/m/8731) is 2014's WPI information on vision processing (also featuring the Axis camera). However, this link has more information into the actual code and processing methods.
 
 Note: DAP1522 = D-Link router 
 
