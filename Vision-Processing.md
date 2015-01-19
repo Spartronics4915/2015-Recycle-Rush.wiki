@@ -98,7 +98,7 @@ We need to choose image processing software in order to assist drivers or automa
 * Be cost conscious, but not necessarily tied to lowest cost.  We are budgeting a maximum of $xxx for this
 
 ### OpenCV - www.opencv.org/
-* Instructions for installing OpenCV for use in a laptop based project:
+* **Instructions for installing OpenCV for use in a laptop based project:**
 
 We think this will be useful for development of image processing algorithms separate from the time when we have access to the robot.  Note: this requires that set the perspective (upper right buttons in Eclipse) to a standard Java project rather than a RobotDev project.
 
@@ -108,13 +108,13 @@ Sample projects that can be run this way are located at:
 https://github.com/mdalton-spartronics/Test-OpenCV
 eventually this may move over to the spartronics repository.  Note: the included project links to OpenCV installed exactly as above...I'm not entirely sure if you can just drop that on your system or if you will need to create a duplicate.
 
-* Instructions for installing OpenCV on the Robot so we can run image processing code there:
+* **Instructions for installing OpenCV on the Robot so we can run image processing code there:**
 
 Note that these instructions and the associated repository contain an OpenCV library configured specifically to run on the Roborio.  We must obtain this library and follow the instructions to place the library and example project on our robot controller.  We are likely to need the webserver address of our Robot which will be: roborio-9999.local or roborio-4915.local depending on which controller we have.
 
 https://github.com/Team2168/2168_Vision_Example
 
-* Use of OpenCV from a Raspberry PI 
+* **Use of OpenCV from a Raspberry PI** 
 
 Eventually we may find that our Roborio does not have sufficient capabilities to run our image processing.  At that point we may want to consider adding an extra processor to our system.
 
