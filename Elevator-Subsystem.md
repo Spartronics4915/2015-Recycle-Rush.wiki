@@ -12,4 +12,4 @@ Grabber -> Cable -> Pulley -> Cable -> Winch
     - Encoder model [am2816a](http://www.andymark.com/product-p/am-2816a.htm)
     - Needs cable [am2993](http://www.andymark.com/product-p/am-2993.htm)
 - PDP channel 11
-- PWM docs: [http://first.wpi.edu/FRC/roborio/release/docs/java/classedu_1_1wpi_1_1first_1_1wpilibj_1_1Talon.html]
+- PWM docs: http://first.wpi.edu/FRC/roborio/release/docs/java/classedu_1_1wpi_1_1first_1_1wpilibj_1_1Talon.html
