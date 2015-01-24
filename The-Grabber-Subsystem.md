@@ -8,5 +8,6 @@ Use two spinning wheels to pull in totes to the grabber.
 * Compressor - Subsystem? It's very simple but we had it as a subsystem last year.  
 * PCM - While I don't think we need to code this, we need to set it up in the CAN online interface.
 * Solenoids - We will need code to control the solenoids in the Grabber Subsystem class.  
+
 ### Secondary components   
 * 2 motor controllers - Operates the wheels to pull in totes. We may want precise control on the width of the grabbers to make the wheels always in contact with the tote, but this may not be possible.  
