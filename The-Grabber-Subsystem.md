@@ -1,10 +1,10 @@
-# General Plan #  
+# General Plan  
   
 The Grabber uses two pneumatic cylinders to move the two arms left and right to close around a tote or recycling container. They plan to make it so that extended pneumatics widens the grip, and retracted pneumatics closes the grip. What we can do for electronics is to wire the two cylinders to the same port on the Pneumatics Control Module (PCM) so that activating that port activates both cylinders.  
-## Secondary Goal ##  
+## Secondary Goal  
 Use two spinning wheels to pull in totes to the grabber.  
 
-# Components necessary for coding #  
+# Components necessary for coding  
 * Compressor - Subsystem? It's very simple but we had it as a subsystem last year.  
 * PCM - While I don't think we need to code this, we need to set it up in the CAN online interface.
 * Solenoids - We will need code to control the solenoids in the Grabber Subsystem class.
