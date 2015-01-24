@@ -5,7 +5,7 @@ The Grabber uses two pneumatic cylinders to move the two arms left and right to 
 Use two spinning wheels to pull in totes to the grabber.  
 
 # Components necessary for coding  
-* Compressor - Subsystem? It's very simple but we had it as a subsystem last year.  
+* [Compressor](http://wpilib.screenstepslive.com/s/4485/m/13809/l/241865-operating-a-compressor-for-pneumatics) - Subsystem? It's very simple but we had it as a subsystem last year.  
 * PCM - While I don't think we need to code this, we need to set it up in the CAN online interface.
 * Solenoids - We will need code to control the solenoids in the Grabber Subsystem class.  
 
