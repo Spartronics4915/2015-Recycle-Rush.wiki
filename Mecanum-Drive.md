@@ -1,0 +1,1 @@
+PDF of the physics of mecanum:  https://drive.google.com/file/d/0BwFMoVrNa1OtYlA3MEgzMWVOMmM/view?usp=sharing
