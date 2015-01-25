@@ -42,10 +42,10 @@ moveTo(position) {
   
     pos = convertPosition(voltage/encoder);
 
-    if loc-pos > 0 // We've above where we want to go
-        lower(loc-pos);
-    else if loc-pos < 0 // We're below
-        raise(loc-pos);
+    if loc - pos > 0 // We've above where we want to go
+        lower(loc - pos);
+    else if loc - pos < 0 // We're below
+        raise(loc - pos);
     else
         return;
 }
