@@ -8,4 +8,24 @@
 
 3.  always up at the height of the tote
        * calculate distance traveled
-       * know when to stop
+       * know when to stop  
+
+## Idea of a plan  
+Push a button, goes to a set position.  
+
+Controls:  
+6 buttons to go to a set tote level. Keyboard?  
+Precise control from a joystick.  
+Make the lift operator able to strafe the robot to line it up.  
+
+Ratchet system to keep the same level? Or PID?
+  
+Camera to tell positioning  
+Limit switches at each level (or at least the bottom and top) Arduino handled to get past dio?  
+Potentiometer to measure distance  
+Encoder to measure distance  
+
+Talon SRX speed ramping  
+
+
+## Pseudo Code  
