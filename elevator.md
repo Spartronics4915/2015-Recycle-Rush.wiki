@@ -28,4 +28,22 @@ Encoder to measure distance
 Talon SRX speed ramping  
 
 
-## Pseudo Code  
+## Commands  
+
+Joystick: ElevatorFineTuning forward and back to move up and down.
+Buttons: ElevatorJumpToPositionX - one for each of the 7 positions
+
+## Methods  
+
+moveTo(position) {    
+  
+loc = getCurrentPosition();  
+  
+pos = convertPosition(voltage/encoder);   
+If loc-pos > 0 //Above where we want to go  
+lower(loc-pos);  
+Else if loc-pos < 0 //Below  
+raise(loc-pos);  
+else  
+return;  
+}  
