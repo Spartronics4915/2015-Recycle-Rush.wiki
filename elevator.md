@@ -35,15 +35,18 @@ Buttons: ElevatorJumpToPositionX - one for each of the 7 positions
 
 ## Methods  
 
-moveTo(position) {    
+```java
+moveTo(position) {
   
-loc = getCurrentPosition();  
+    loc = getCurrentPosition();
   
-pos = convertPosition(voltage/encoder);   
-If loc-pos > 0 //Above where we want to go  
-lower(loc-pos);  
-Else if loc-pos < 0 //Below  
-raise(loc-pos);  
-else  
-return;  
-}  
+    pos = convertPosition(voltage/encoder);
+
+    if loc-pos > 0 // We've above where we want to go
+        lower(loc-pos);
+    else if loc-pos < 0 // We're below
+        raise(loc-pos);
+    else
+        return;
+}
+```
