@@ -7,6 +7,7 @@ January 25, 2015
 Today we added a command (MoveStraightGivenDistanceCommand) to move the robot forwards or backwards a set amount based on an input. This command uses the number of rotations and the circumference of the wheel to allow us to compute the distance using number of ticks on the encoder. We also created a test plan for the Talons next time we are using the chassis after the encoders are installed. The Talon manual can be found here: http://www.crosstheroadelectronics.com/Talon%20SRX%20Software%20Reference%20Manual.pdf 
 
 [PDF of diagram](https://drive.google.com/file/d/0BwFMoVrNa1OtbWJwZmg3LWJLcjQ/view?usp=sharing)
+image1.JPG
 
 Talon test plan
 (all numbers indicate a section in the manual linked above)
