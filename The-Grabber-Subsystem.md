@@ -1,6 +1,6 @@
 # General Plan  
   
-The Grabber uses two pneumatic cylinders to move the two arms left and right to close around a tote or recycling container. They plan to make it so that extended pneumatics widens the grip, and retracted pneumatics closes the grip. What we can do for electronics is to wire the two cylinders to the same port on the Pneumatics Control Module (PCM) so that activating that port activates both cylinders.  
+The Grabber uses two pneumatic cylinders to move the two arms left and right to close around a tote or recycling container. There will be a smaller cylinder with a spring that will release to allow the arms to be in an intermediate position, and there will be a larger pneumatic cylinder that will push and pull the other arm to allow for picking up totes oriented the wide way. This will require a double solenoid (for the large pneumatic cylinder) and a single solenoid (for the small, spring-loaded pneumatic cylinder).
 ### Secondary Goal  
 Use two spinning wheels to pull in totes to the grabber.  
 
