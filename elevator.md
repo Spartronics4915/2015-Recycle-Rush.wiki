@@ -48,5 +48,6 @@ moveTo(position) {
         raise(loc - pos);
     else
         return;
-}
-```
+}  
+
+calibrate command that sets each position based off of where it currently is physically.
