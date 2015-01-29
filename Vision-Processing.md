@@ -156,6 +156,10 @@ Problems with the basic camera function
 Info about getting broken pipe errors.  This suggests we need to use a 32-bit JDK
  * http://www.chiefdelphi.com/forums/showthread.php?t=133401&highlight=CameraServer
 
+Other team's experiencing problems after upgrading the WPI libraries on 1/24
+* http://www.chiefdelphi.com/forums/showthread.php?t=132982&highlight=USB+Camera
+
+
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
 
 Useful links:
