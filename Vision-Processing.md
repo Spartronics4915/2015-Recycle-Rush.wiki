@@ -80,6 +80,10 @@ Useful links:
 
 http://www.chiefdelphi.com/forums/showthread.php?t=132509&highlight=lifecam+image+capture - refers to the Eclipse Java WPI simple vision example projects.  _Updates pending to increase frame rate next week_
 
+Information on how to use the intermediate vision example with multiple cameras:
+https://github.com/Merfoo/MultiCamera
+
+
 The following instructions need verification.
 
 - [] Plug the camera into either one of the USB ports on the RoboRIO.  
