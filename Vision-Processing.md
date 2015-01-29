@@ -143,6 +143,12 @@ This package can be used for calculations leading to the generation of instructi
 
 This system requires the use of LabView software or at least all easily located examples refer to it.  As such we are looking at other options since we don't use LabView.
 
+## Troubleshooting
+Problems with the basic camera function
+* http://www.chiefdelphi.com/forums/showthread.php?t=132432&highlight=CameraServer
+* http://www.chiefdelphi.com/forums/attachment.php?attachmentid=17782&d=1420782395 (turn on the Camera HW in default view)
+
+
 ## Prioritized tasks for vision processing in Recycle Rush (TBD)
 
 Useful links:
