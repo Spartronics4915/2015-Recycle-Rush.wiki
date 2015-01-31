@@ -14,5 +14,7 @@ This year, our electronics system will be heavily oriented towards CAN, rather t
 * **In your browser, access roborio-4915.local** (if prompted, password is _password_)  
 * **Check to see that the Talons appear (with configuration, they should be identified as 10, 11, 12, 13**)  
 * Check to see that all programs are up to date - found at C:\Users\Public\Public Documents\FRC (current version for the Talon SRX is 1.1, though listed as 1.01; 1.37 for the PDP; and 1.62 for the PCM)  
+  
+NOTE: The motors heat up substantially while run - be sure to keep wires away to avoid complications! 
 
  
