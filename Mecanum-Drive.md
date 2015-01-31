@@ -23,3 +23,4 @@ Talon test plan
 * Check that there are PID values (11)
 * Document default PID values
 * Power cycle robot and check to see if PID values remain constant (11.1)
+* Update Talon firmware
