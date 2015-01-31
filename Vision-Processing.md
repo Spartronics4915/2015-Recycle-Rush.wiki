@@ -187,5 +187,8 @@ Useful links:
     1. What field components or other resources do we need for simulation validation? ie. do we need some of the red and blue carpet to evaluate contrast?  
     1. Do we need a curtain of some sort to obstruct the driver's view?
 
+#Using more than one camera:
+Found this link on CD about this: http://www.chiefdelphi.com/forums/showthread.php?t=133559&highlight=2+cameras+roborio
+
 #Note: 
 Concerning the issue with the driver station and not being able to display and image. I got it to work by using the intermediate vision instead of the simple vision example. I then edited the code to remove the extras that we would not be using (the intermediate vision comes with some stuff about image processing).
