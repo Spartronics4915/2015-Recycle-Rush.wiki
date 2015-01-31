@@ -20,8 +20,8 @@ Install Image
 Install Java 1.8 on Classmate
 Install Java 8 on RoboRio
 
+to be continued...
+
 #Imaging the RoboRio
 Follow the steps here:
 http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio
-
-to be continued...
