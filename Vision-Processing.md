@@ -190,5 +190,8 @@ Useful links:
 #Using more than one camera:
 Found this link on CD about this: http://www.chiefdelphi.com/forums/showthread.php?t=133559&highlight=2+cameras+roborio
 
+#Distance:
+Found this link on reddit giving an equation to find the distance to a tote! http://www.reddit.com/r/FRC/comments/2tt5yj/distance_equation_for_vision_in_autonomous_with/
+
 #Note: 
 Concerning the issue with the driver station and not being able to display and image. I got it to work by using the intermediate vision instead of the simple vision example. I then edited the code to remove the extras that we would not be using (the intermediate vision comes with some stuff about image processing).
