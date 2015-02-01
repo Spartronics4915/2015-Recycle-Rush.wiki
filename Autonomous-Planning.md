@@ -20,3 +20,5 @@ Perfect Auto Team -
 * Robot that carries the center and the left recycling containers to the auto zone.  
 * Robot in line with each tote to stack and move the tote stack to the auto zone.  
 
+#Multiple Autonomous Programs
+CD thread: http://www.chiefdelphi.com/forums/showthread.php?t=132592&highlight=autonomous
