@@ -25,3 +25,6 @@ to be continued...
 #Imaging the RoboRio
 Follow the steps here:
 http://wpilib.screenstepslive.com/s/4485/m/13503/l/144984-imaging-your-roborio
+
+1/31/15
+We updated the firmware on the Talons to version 1.4 
