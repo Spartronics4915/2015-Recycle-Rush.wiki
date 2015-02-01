@@ -26,8 +26,8 @@ CD thread: http://www.chiefdelphi.com/forums/showthread.php?t=132592&highlight=a
 #UPDATE 1/31
 The following has been decided:
 - Multiple autonomous programs will be used. There will be 3 basic programs:
-     1) Move robot into auto zone (4pts.)
-     2) Move robot and tote into auto zone, then get out of the way (10pts.)
-     3) Move robot and container into auto zone, then get out of the way (12pts.)
+     - Move robot into auto zone (4pts.)
+     - Move robot and tote into auto zone, then get out of the way (10pts.)
+     - Move robot and container into auto zone, then get out of the way (12pts.)
 - If time and testing permits, a forth program will be made. This will pick up a container, drop it in the autozone, then go back and get another container and place it in the auto zone.
 - Vision processing will NOT be used in autonomous.
