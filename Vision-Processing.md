@@ -80,10 +80,6 @@ Useful links:
 
 http://www.chiefdelphi.com/forums/showthread.php?t=132509&highlight=lifecam+image+capture - refers to the Eclipse Java WPI simple vision example projects.  _Updates pending to increase frame rate next week_
 
-Information on how to use the intermediate vision example with multiple cameras:
-https://github.com/Merfoo/MultiCamera
-
-
 The following instructions need verification.
 
 - [] Plug the camera into either one of the USB ports on the RoboRIO.  
@@ -191,6 +187,8 @@ Useful links:
 Found this link on CD about this: http://www.chiefdelphi.com/forums/showthread.php?t=133559&highlight=2+cameras+roborio
 
 Thread with example code: http://www.chiefdelphi.com/forums/showthread.php?t=133771
+
+Also could be helpful: https://github.com/Merfoo/MultiCamera
 
 #Distance:
 Found this link on reddit giving an equation to find the distance to a tote! http://www.reddit.com/r/FRC/comments/2tt5yj/distance_equation_for_vision_in_autonomous_with/
