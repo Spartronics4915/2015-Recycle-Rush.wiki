@@ -1,10 +1,10 @@
 This is a custom system that is designed for ease of use in any section of the robot
 
 at the top of the file that you wish to use the system please include the header:
-'''java
+```java
 import org.usfirst.frc4915.debuggersystem.CustomDebugger;
 import org.usfirst.frc4915.debuggersystem.CustomDebugger.LoggerNames;
-'''
+```
 
 
 the custom debugger takes no parameters to construct, simply call:   
