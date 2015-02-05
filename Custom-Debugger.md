@@ -22,10 +22,10 @@ resetFilter()
 // resets the filter to allow all LoggerNames
 
 stopParentHandlerLoggerUse()
-// a private utility method that should only ever be called by customDebugger itself
+// a private utility method that the customDebugger uses to fix a formatter issue, automatically called during initialization
 
 setFormatter()
-// a private utility method that the customDebugger uses for its initialization
+// a private utility method that the customDebugger uses to set the customFormatter to add the logger handlers, automatically called during initialization
 
 checkFilter()
 // returns an array of booleans that represent whether a LoggerNames at index i
