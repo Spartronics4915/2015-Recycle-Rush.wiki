@@ -18,6 +18,10 @@ The system's initializer will take care of the rest.
 
 Now onto the methods:
 ```java
+
+setFilter(loggerNames)
+//sets the debugger to only show this logger's output
+
 resetFilter()
 // resets the filter to allow all LoggerNames
 
