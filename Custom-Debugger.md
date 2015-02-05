@@ -5,7 +5,7 @@ the custom debugger takes no parameters to construct, simply call:
 CustomDebugger yourNameHere = new CustomDebugger();
 ```
 
-First off to add more logger names, simply add more names in this format:
+First off to add more logger names, simply add more names in this format in customDebugger.java:
 ```java
 enum LoggerNames {   
     desiredName,   
