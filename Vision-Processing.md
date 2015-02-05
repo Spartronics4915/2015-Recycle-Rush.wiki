@@ -190,6 +190,8 @@ Thread with example code: http://www.chiefdelphi.com/forums/showthread.php?t=133
 
 Also could be helpful: https://github.com/Merfoo/MultiCamera
 
+And this: http://www.chiefdelphi.com/forums/showthread.php?t=133939&highlight=2+cameras+roborio+java
+
 #Distance:
 Found this link on reddit giving an equation to find the distance to a tote! http://www.reddit.com/r/FRC/comments/2tt5yj/distance_equation_for_vision_in_autonomous_with/
 
