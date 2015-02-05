@@ -190,6 +190,8 @@ Useful links:
 #Using more than one camera:
 Found this link on CD about this: http://www.chiefdelphi.com/forums/showthread.php?t=133559&highlight=2+cameras+roborio
 
+Thread with example code: http://www.chiefdelphi.com/forums/showthread.php?t=133771
+
 #Distance:
 Found this link on reddit giving an equation to find the distance to a tote! http://www.reddit.com/r/FRC/comments/2tt5yj/distance_equation_for_vision_in_autonomous_with/
 
