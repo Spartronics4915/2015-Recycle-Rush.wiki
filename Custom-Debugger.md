@@ -1,35 +1,42 @@
 This is a custom system that is designed for ease of use in any section of the robot
 
 the custom debugger takes no parameters to construct, simply call:   
-`CustomDebugger yourNameHere = new CustomDebugger();`
+```java
+CustomDebugger yourNameHere = new CustomDebugger();
+```
 
 First off to add more logger names, simply add more names in this format:
-   ` enum LoggerNames   
-    {   
-         desiredName,   
-         desiredName2,   
-         desiredName3;   
-    }   `
-the system's initializer will take care of the rest.
+```java
+enum LoggerNames {   
+    desiredName,   
+    desiredName2,   
+    desiredName3;   
+}
+```
+
+The system's initializer will take care of the rest.
 
 Now onto the methods:
-resetFilter ()
-resets the filter to allow all LoggerNames
+```java
+resetFilter()
+// resets the filter to allow all LoggerNames
 
 stopParentHandlerLoggerUse()
-a private utility method that should only ever be called by customDebugger itself
+// a private utility method that should only ever be called by customDebugger itself
 
 setFormatter()
-a private utility method that the customDebugger uses for its initialization
+// a private utility method that the customDebugger uses for its initialization
 
-checkFilter ()
-returns an array of booleans that represent whether a LoggerNames at index i
-is on or off
+checkFilter()
+// returns an array of booleans that represent whether a LoggerNames at index i
+// is on or off
 
 logError(LoggerNames, String)
-after constructing a customDebugger object, this is how to log errors from any system
-in the robot code, specify what LoggerNames you would like the system to log it as
-and then pass it the desired error or debug message, the error will print out in format:
-Chosen LoggerNames: String
+// after constructing a customDebugger object, this is how to log errors from any system
+// in the robot code, specify what LoggerNames you would like the system to log it as
+// and then pass it the desired error or debug message, the error will print out in format:
+//
+// Chosen LoggerNames: String
+```
 
-and that's it, have some russian for your hard work reading: не Путин удивительно?
+And that's it, have some Russian for your hard work reading: не Путин удивительно?
