@@ -195,5 +195,11 @@ And this: http://www.chiefdelphi.com/forums/showthread.php?t=133939&highlight=2+
 #Distance:
 Found this link on reddit giving an equation to find the distance to a tote! http://www.reddit.com/r/FRC/comments/2tt5yj/distance_equation_for_vision_in_autonomous_with/
 
+#Top view camera
+Download the camera viewer here: http://www.bustatech.com/wp-content/uploads/files/WebcamViewer%20V1.0.zip
+Download the "always on top" program here: 
+To use the camera viewer, simply open the app from the zip file, select the camera in the top right, and hit connect.
+To use the always on top program, open the app from the zip, select the window you want to keep on top, and hit Ctrl +Space. To remove it from the top, hit Ctrl+Space again.
+
 #Note: 
 Concerning the issue with the driver station and not being able to display and image. I got it to work by using the intermediate vision instead of the simple vision example. I then edited the code to remove the extras that we would not be using (the intermediate vision comes with some stuff about image processing).
