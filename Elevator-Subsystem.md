@@ -20,13 +20,28 @@ Make the lift operator able to strafe the robot to line it up.
 
 Ratchet system to keep the same level? Or PID?
   
+calibrate command that sets each position based off of where it currently is physically.
+
+## Overall Design
+
+Metal rail in the middle of the robot with a grabber sliding up and down.
+
+Grabber -> Cable -> Pulley -> Cable -> Winch
+
+## Encoder for the winch
+
+- Andymark model am2791 encoder and motor assembly
+    - Encoder model [am2816a](http://www.andymark.com/product-p/am-2816a.htm)
+    - Needs cable [am2993](http://www.andymark.com/product-p/am-2993.htm)
+- PDP channel 11
+- PWM docs: http://first.wpi.edu/FRC/roborio/release/docs/java/classedu_1_1wpi_1_1first_1_1wpilibj_1_1Talon.html
+  
 Camera to tell positioning  
 Limit switches at each level (or at least the bottom and top) Arduino handled to get past dio?  
 Potentiometer to measure distance  
 Encoder to measure distance  
 
 Talon SRX speed ramping  
-
 
 ## Commands  
 
@@ -49,19 +64,3 @@ moveTo(position) {
     else
         return;
 }  
-
-calibrate command that sets each position based off of where it currently is physically.
-
-## Overall Design
-
-Metal rail in the middle of the robot with a grabber sliding up and down.
-
-Grabber -> Cable -> Pulley -> Cable -> Winch
-
-## Encoder for the winch
-
-- Andymark model am2791 encoder and motor assembly
-    - Encoder model [am2816a](http://www.andymark.com/product-p/am-2816a.htm)
-    - Needs cable [am2993](http://www.andymark.com/product-p/am-2993.htm)
-- PDP channel 11
-- PWM docs: http://first.wpi.edu/FRC/roborio/release/docs/java/classedu_1_1wpi_1_1first_1_1wpilibj_1_1Talon.html
