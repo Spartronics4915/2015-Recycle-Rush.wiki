@@ -65,3 +65,6 @@ Accepts a Joystick, forward on the joystick will raise the elevator, backwards w
   
 # Elevator test plan  
 * Run ElevatorPositionCalibration button.  
+* Run ElevatorFineTune (using the joystick)  
+* Run ElevatorJumpToPosition (using the buttons on the smartDashboard)  
+* Run ElevatorJumpToPosition (using the buttons on the joystick)
