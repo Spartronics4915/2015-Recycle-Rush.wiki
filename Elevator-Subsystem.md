@@ -50,17 +50,14 @@ Buttons: ElevatorJumpToPositionX - one for each of the 7 positions
 
 ## Methods  
 
-```java
-moveTo(position) {
-  
-    loc = getCurrentPosition();
-  
-    pos = convertPosition(voltage/encoder);
+**moveWithJoystick(Joystick)**
 
-    if loc - pos > 0 // We've above where we want to go
-        lower(loc - pos);
-    else if loc - pos < 0 // We're below
-        raise(loc - pos);
-    else
-        return;
-}  
+Accepts a Joystick, forward on the joystick will raise the elevator, backwards will lower the      elevator.
+
+
+**moveElevator(double speed)**
+
+## Checklist for using the elevator.
+* Test to make sure values in the code are correct.
+* Make sure control mode is set properly
+* Test limit switches functionality.
