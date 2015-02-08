@@ -29,10 +29,10 @@ The following has been decided:
      - Move robot into auto zone (4pts.)
      - Move robot and tote into auto zone, then get out of the way (10pts.)
      - Move robot and container into auto zone, then get out of the way (12pts.)
-- If time and testing permits, a forth program will be made. This will pick up a container, drop it in the autozone, then go back and get another container and place it in the auto zone.
+- If time and testing permits, a fourth program will be made. This will pick up a container, drop it in the autozone, then go back and get another container and place it in the auto zone.
 - Vision processing will NOT be used in autonomous.
 
 Reasoning behind these decisions:
 - Multiple autonomous programs will add flexibility to our robot.
 - Making a stack, of any kind, will simply take to much time with the grabber we designed.
-- Vision processing, although nice, did not seam worth while given our strategies. Non of these need it, and adding for little extra functionality is a waste of time.
+- Vision processing, although nice, did not seem worth while given our strategies. None of these need it, and adding for little extra functionality is a waste of time.
