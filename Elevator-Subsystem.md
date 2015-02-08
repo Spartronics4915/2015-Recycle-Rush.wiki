@@ -60,4 +60,8 @@ Accepts a Joystick, forward on the joystick will raise the elevator, backwards w
 ## Checklist for using the elevator.
 * Test to make sure values in the code are correct.
 * Make sure control mode is set properly
-* Test limit switches functionality.
+* Test limit switches functionality.  
+  
+  
+# Elevator test plan  
+* Run ElevatorPositionCalibration button.  
