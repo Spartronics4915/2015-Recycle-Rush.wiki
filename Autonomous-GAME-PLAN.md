@@ -51,5 +51,3 @@ The point of this is to score a robot set while staying out of the way of other 
 **Ends with...**
 * Robot in auto zone   
 * Elevator and grabber systems in same position as when initiated  
-  
-![Rough sketch of three basic strategies](https://drive.google.com/file/d/0BwTTgODyocdkMF9DS2lDRmp2UHM/view?usp=sharing)
