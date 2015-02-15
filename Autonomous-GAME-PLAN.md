@@ -1,5 +1,5 @@
-##Tote Strategy  
-###Presets:   
+###Tote Strategy  
+**Presets:***   
 * Pre-pressurized  
 * Grabber open   
 * Elevator at or near level 0   
@@ -7,7 +7,7 @@
 * Can function with any of the three staging zones, though preferably either of the sides  
 * Must have body on the side of auto zone  
   
-###Actions:  
+**Actions:**  
 * Sets elevator to level 0 (verifies if already there)  
 * Closes grabber (will only work when pressurized)   
 * Lifts elevator to level 1  
@@ -16,7 +16,8 @@
 * Opens grabber  
 * Backs up 1 ft to clear tote  
   
-##Container Strategy 
+###Container Strategy 
+**Presets:**  
   
   
-##Just Drive
+###Just Drive
