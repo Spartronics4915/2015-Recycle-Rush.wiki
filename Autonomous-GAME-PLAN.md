@@ -5,13 +5,13 @@
 * Elevator at or near level 0   
 * Starts with grabber around (not touching) yellow tote  
 * Can function at any of the three staging zones, though prefer either of the sides  
-* Must have robot facing toward driver stations 
+* Must have robot facing toward driver stations (body toward auto zone)
   
 **Actions:**  
 * Sets elevator to level 0 (verifies if already there)  
 * Closes grabber (will only work when pressurized)   
 * Lifts elevator to level 1  
-* Moves backward 11 ft
+* Moves backward 12 ft
   
 **Ends with...**
 * Robot in auto zone   
@@ -21,8 +21,24 @@
   
 ###Container Strategy 
 **Presets:**
-* 
+* Pre-pressurized  
+* Grabber open   
+* Elevator at or near level 0   
+* Starts with grabber around (not touching) yellow tote  
+* Can function at any of the three staging zones, though prefer either of the sides  
+* Must have robot facing toward driver stations (body toward auto zone)  
+  
+**Actions:**  
+* Sets elevator to level 1.5
+* Closes grabber (will only work when pressurized)   
+* Lifts elevator to level 2.5 
+* Moves backward 12 ft
+  
+**Ends with...**
+* Robot in auto zone   
+* Grabber closed (around container)   
+* Elevator at level 2.5   
+* One recycling container in auto zone
   
 ###Just Drive
-
 
