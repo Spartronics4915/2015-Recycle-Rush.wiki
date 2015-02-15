@@ -40,5 +40,14 @@
 * Elevator at level 2.5   
 * One recycling container in auto zone
   
-###Just Drive
-
+###Just Drive  
+**Presets:**
+* Robot should be located directly in front of auto zone (at tape)  
+The point of this is to score a robot set while staying out of the way of other robots, so prefer starting away from teammates (ie the side of the field away from the scoring platform)   
+  
+**Actions:**  
+* Moves forward 5 ft
+  
+**Ends with...**
+* Robot in auto zone   
+* Elevator and grabber systems in same position as when initiated  
