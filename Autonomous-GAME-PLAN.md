@@ -2,7 +2,7 @@
 **Presets:**
 * Pre-pressurized  
 * Grabber open   
-* Elevator at or near level 0   
+* Elevator at level 0   
 * Starts with grabber around (not touching) yellow tote  
 * Can function at any of the three staging zones, though prefer either of the sides  
 * Must have robot facing toward driver stations (body toward auto zone)
