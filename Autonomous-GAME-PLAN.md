@@ -11,7 +11,7 @@
 * Sets elevator to level 0 (verifies if already there)  
 * Closes grabber (will only work when pressurized)   
 * Lifts elevator to level 1  
-* Moves backward 12 ft  
+* Moves backward 9.5 ft  
 * Lowers elevator to level 0  
 * Opens grabber  
   
@@ -34,7 +34,7 @@
 * Sets elevator to level 1.5
 * Closes grabber (will only work when pressurized)   
 * Lifts elevator to level 2.5 
-* Moves backward 12 ft  
+* Moves backward 9.5 ft  
 * Lowers elevator to level 1.5  
 * Opens grabber
   
@@ -74,7 +74,8 @@ The point of this is to score a robot set while staying out of the way of other 
 * Lowers elevator to level 0  
 * Closes grabber  
 * Lifts elevator to level 1  
-* Strafes left 12 ft (into auto zone)  
+* Strafes left 9.5 ft (into auto zone)  
+    * Not accurate - changing to turn 90 degrees, then drive straight    
 * Opens grabber
   
 **Ends with...**
