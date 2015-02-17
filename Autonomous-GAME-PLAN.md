@@ -41,7 +41,7 @@
 **Ends with...**
 * Robot in auto zone   
 * Grabber open (around container)   
-* Elevator at level 2.5   
+* Elevator at level 1.5   
 * One recycling container in auto zone
   
 ###Just Drive  
