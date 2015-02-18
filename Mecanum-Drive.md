@@ -24,3 +24,6 @@ Talon test plan
 * Document default PID values
 * Power cycle robot and check to see if PID values remain constant (11.1)
 * Update Talon firmware
+
+Here is a link to an image of the direction that each motor should turn when traveling any direction. 
+http://www.chiefdelphi.com/forums/attachment.php?attachmentid=18389&d=1424102667 
