@@ -202,6 +202,7 @@ To use the camera viewer, simply open the app from the zip file, select the came
 To use the always on top program, open the app from the zip, select the window you want to keep on top, and hit Ctrl +Space. To remove it from the top, hit Ctrl+Space again.
 
 #Axis camera 2015
+IP: 10.49.15.11
 Username: root
 Password: password
 
