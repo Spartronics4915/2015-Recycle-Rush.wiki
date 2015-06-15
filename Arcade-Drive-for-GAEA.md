@@ -1,0 +1,1 @@
+For the 4th of July parade we changed the wheel and so we had to change the code to Arcade Drive. We changed the default command (found in RobotMap) to ArcadeDriveCommand. For reasons still unknown, all the wheels were going backwards, so we inverted all of them. 
